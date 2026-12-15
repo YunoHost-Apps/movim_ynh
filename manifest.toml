@@ -65,6 +65,7 @@ ram.runtime = "50M"
         "php8.5-pgsql",
         "php8.5-xml",
         "php8.5-intl",
+        "php8.5-zip",
         "postgresql",
         "postgresql-contrib",
         "apt-transport-https",
@@ -74,4 +75,4 @@ ram.runtime = "50M"
     type = "postgresql"
 
     [resources.composer]
-    version = "2.11.3"
+    version = "2.11.4"
